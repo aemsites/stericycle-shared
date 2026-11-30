@@ -29,13 +29,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/about/news-articles</loc>
-    <lastmod>2026-05-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/news-articles"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/news-articles"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/news-articles"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/about/press-releases/old-data-may-create-new-risks-for-businesses</loc>
     <lastmod>2025-04-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/press-releases/old-data-may-create-new-risks-for-businesses"/>
@@ -51,7 +44,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/about/company-overview/who-we-are</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/company-overview/who-we-are"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/company-overview/who-we-are"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/company-overview/who-we-are"/>
@@ -78,7 +71,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/about</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/social-responsibility"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about"/>
@@ -208,14 +201,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/press-releases/five-actions-to-reduce-the-risk-of-fraud"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/about/press-releases</loc>
-    <lastmod>2025-04-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/press-releases"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/press-releases"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/press-releases"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/press-releases"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/about/press-releases/say-goodbye-to-unpleasant-memories-from-2016-at-the-tenth-annual</loc>
     <lastmod>2025-04-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/press-releases/say-goodbye-to-unpleasant-memories-from-2016-at-the-tenth-annual"/>
@@ -242,19 +227,6 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/press-releases/shred-it-and-national-cyber-security-alliance-call-on-organizati"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/press-releases/shred-it-and-national-cyber-security-alliance-call-on-organizati"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/press-releases/shred-it-and-national-cyber-security-alliance-call-on-organizati"/>
-  </url>
-  <url>
-    <loc>https://www.shredit.com/en-us/about/media-contacts</loc>
-    <lastmod>2025-04-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="en-NL" href="https://www.shredit.com/en-nl/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shredit.com/fr-ca/%C3%A0-propos-de-Shred-it/contacts-m%C3%A9dias"/>
-    <xhtml:link rel="alternate" hreflang="en-BE" href="https://www.shredit.com/en-be/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="en-LU" href="https://www.shredit.com/en-lu/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/media-contacts"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/media-contacts"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/about/press-releases/professional-shredders-shred-it-and-tony-hawk-team-up-to-raise-awareness-of-consumer-fraud-and-identity-theft</loc>
@@ -465,32 +437,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/press-releases/shred-it-urges-businesses-to-be-increasingly-vigilant-as-interna"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/about/social-responsibility/diversity-inclusion</loc>
-    <lastmod>2025-04-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-NL" href="https://www.shredit.com/en-nl/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shredit.com/fr-ca/%C3%A0-propos-de-Shred-it/social-responsibility/diversit%C3%A9-et-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-BE" href="https://www.shredit.com/en-be/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-LU" href="https://www.shredit.com/en-lu/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/social-responsibility/diversity-inclusion"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/social-responsibility/diversity-inclusion"/>
-  </url>
-  <url>
-    <loc>https://www.shredit.com/en-us/about/social-responsibility/sustainability</loc>
-    <lastmod>2026-04-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="en-NL" href="https://www.shredit.com/en-nl/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shredit.com/fr-ca/%C3%A0-propos-de-Shred-it/social-responsibility/durabilit%C3%A9"/>
-    <xhtml:link rel="alternate" hreflang="en-BE" href="https://www.shredit.com/en-be/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="en-LU" href="https://www.shredit.com/en-lu/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/social-responsibility/sustainability"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/social-responsibility/sustainability"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/blog</loc>
     <lastmod>2025-06-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog"/>
@@ -507,19 +453,6 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://www.shredit.com/es-es/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog"/>
-  </url>
-  <url>
-    <loc>https://www.shredit.com/en-us/about/social-responsibility/policies-and-positions</loc>
-    <lastmod>2026-05-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-NL" href="https://www.shredit.com/en-nl/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shredit.com/fr-ca/%C3%A0-propos-de-Shred-it/social-responsibility/politiques-et-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-BE" href="https://www.shredit.com/en-be/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-LU" href="https://www.shredit.com/en-lu/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/about/social-responsibility/policies-and-positions"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/about/social-responsibility/policies-and-positions"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/10-most-dangerous-ways-to-dispose-of-hard-drives</loc>
@@ -725,7 +658,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/6-proven-ways-to-reduce-workplace-fraud</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/6-proven-ways-to-reduce-workplace-fraud"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/6-proven-ways-to-reduce-workplace-fraud"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/6-proven-ways-to-reduce-workplace-fraud"/>
@@ -848,13 +781,6 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/are-mega-breaches-becoming-the-norm"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/are-mega-breaches-becoming-the-norm"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/are-mega-breaches-becoming-the-norm"/>
-  </url>
-  <url>
-    <loc>https://www.shredit.com/en-us/blog/are-you-shredding-these-documents-you-should-be</loc>
-    <lastmod>2025-08-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/are-you-shredding-these-documents-you-should-be"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/are-you-shredding-these-documents-you-should-be"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/are-you-shredding-these-documents-you-should-be"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/ask-the-expert-2019-cybersecurity-trends</loc>
@@ -2355,7 +2281,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/what-goes-in-shredding-bin</loc>
-    <lastmod>2025-06-26</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/what-goes-in-shredding-bin"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/what-goes-in-shredding-bin"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/what-goes-in-shredding-bin"/>
@@ -2418,7 +2344,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/what-is-data-destruction</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/what-is-data-destruction"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/blog/what-is-data-destruction"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/what-is-data-destruction"/>
@@ -2488,13 +2414,6 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/what-to-shred-what-not-to-shred-legal-industry"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/what-to-shred-what-not-to-shred-legal-industry"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/what-to-shred-what-not-to-shred-legal-industry"/>
-  </url>
-  <url>
-    <loc>https://www.shredit.com/en-us/blog/what-types-of-documents-should-i-shred</loc>
-    <lastmod>2025-04-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/what-types-of-documents-should-i-shred"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/blog/what-types-of-documents-should-i-shred"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/what-types-of-documents-should-i-shred"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/blog/what-you-should-know-about-paper-recycling</loc>
@@ -2881,7 +2800,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/offer</loc>
-    <lastmod>2025-12-01</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/offer"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/offer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/offer"/>
@@ -3383,7 +3302,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/secure-shredding-services</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/secure-shredding-services"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/secure-shredding-services"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/secure-shredding-services"/>
@@ -3396,7 +3315,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/amarillo</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/amarillo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/amarillo"/>
   </url>
@@ -3568,7 +3487,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/akron</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/akron"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/akron"/>
   </url>
@@ -3589,7 +3508,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/athens</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/athens"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/athens"/>
   </url>
@@ -3610,7 +3529,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/allentown</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/allentown"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/allentown"/>
   </url>
@@ -3664,7 +3583,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/aston</loc>
-    <lastmod>2025-08-27</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/aston"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/aston"/>
   </url>
@@ -3701,7 +3620,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/augusta</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/augusta"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/augusta"/>
   </url>
@@ -3744,7 +3663,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/anaheim</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/anaheim"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/anaheim"/>
   </url>
@@ -3854,7 +3773,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/bridgewater</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/bridgewater"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/bridgewater"/>
   </url>
@@ -3866,7 +3785,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/bakersfield</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/bakersfield"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/bakersfield"/>
   </url>
@@ -3896,13 +3815,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/columbia</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/columbia"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/columbia"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/charleston</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/charleston"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/charleston"/>
   </url>
@@ -3926,13 +3845,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/chattanooga</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/chattanooga"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/chattanooga"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/central-pa-lancaster</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/central-pa-lancaster"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/central-pa-lancaster"/>
   </url>
@@ -3980,7 +3899,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/davenport</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/davenport"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/davenport"/>
   </url>
@@ -3993,7 +3912,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/drums</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/drums"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/drums"/>
   </url>
@@ -4035,7 +3954,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/fayetteville</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/fayetteville"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/fayetteville"/>
   </url>
@@ -4047,13 +3966,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/erie</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/erie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/erie"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/fremont</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/fremont"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/fremont"/>
   </url>
@@ -4089,13 +4008,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/green-bay</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/green-bay"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/green-bay"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/jackson</loc>
-    <lastmod>2025-08-27</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/jackson"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/jackson"/>
   </url>
@@ -4131,7 +4050,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/kingsport</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/kingsport"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/kingsport"/>
   </url>
@@ -4155,19 +4074,19 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/jacksontn</loc>
-    <lastmod>2025-06-12</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/jacksontn"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/jacksontn"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/lafayette</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/lafayette"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/lafayette"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/laredo</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/laredo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/laredo"/>
   </url>
@@ -4191,7 +4110,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/long-beach</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/long-beach"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/long-beach"/>
   </url>
@@ -4203,13 +4122,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/longview</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/longview"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/longview"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/lubbock</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/lubbock"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/lubbock"/>
   </url>
@@ -4227,7 +4146,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/macon</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/macon"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/macon"/>
   </url>
@@ -4245,13 +4164,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/montgomery</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/montgomery"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/montgomery"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/modesto</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/modesto"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/modesto"/>
   </url>
@@ -4287,7 +4206,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/milwaukee</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/milwaukee"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/milwaukee"/>
   </url>
@@ -4299,7 +4218,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/mesa</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/mesa"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/mesa"/>
   </url>
@@ -4323,13 +4242,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/phoenix</loc>
-    <lastmod>2026-03-24</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/phoenix"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/phoenix"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/paducah</loc>
-    <lastmod>2025-08-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/paducah"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/paducah"/>
   </url>
@@ -4365,19 +4284,19 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/sacramento</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/sacramento"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/sacramento"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/newnan</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/newnan"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/newnan"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/omaha</loc>
-    <lastmod>2026-03-30</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/omaha"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/omaha"/>
   </url>
@@ -4432,7 +4351,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/proctorville</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/proctorville"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/proctorville"/>
   </url>
@@ -4444,7 +4363,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/sarasota</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/sarasota"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/sarasota"/>
   </url>
@@ -4498,13 +4417,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/norfolk</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/norfolk"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/norfolk"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/newport-news</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/newport-news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/newport-news"/>
   </url>
@@ -4516,13 +4435,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/orland-park</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/orland-park"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/orland-park"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/parsippany</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/parsippany"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/parsippany"/>
   </url>
@@ -4534,7 +4453,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/pensacola</loc>
-    <lastmod>2026-02-19</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/pensacola"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/pensacola"/>
   </url>
@@ -4552,7 +4471,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/oceanside</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/oceanside"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/oceanside"/>
   </url>
@@ -4571,13 +4490,13 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/oklahoma-city</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/oklahoma-city"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/oklahoma-city"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/puerto-rico</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/puerto-rico"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/puerto-rico"/>
   </url>
@@ -4601,7 +4520,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/yonkers</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/yonkers"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/yonkers"/>
   </url>
@@ -4633,7 +4552,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/worcester</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/worcester"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/worcester"/>
   </url>
@@ -4651,25 +4570,25 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/shreveport</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/shreveport"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/shreveport"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/tyler</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/tyler"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/tyler"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/savannah</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/savannah"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/savannah"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/spokane</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/spokane"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/spokane"/>
   </url>
@@ -4681,19 +4600,19 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/toledo</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/toledo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/toledo"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/trenton</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/trenton"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/trenton"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/topeka</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/topeka"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/topeka"/>
   </url>
@@ -4711,19 +4630,19 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/rockford</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/rockford"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/rockford"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/south-bend</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/south-bend"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/south-bend"/>
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/stamford</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/stamford"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/stamford"/>
   </url>
@@ -4735,7 +4654,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/santa-barbara</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/santa-barbara"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/santa-barbara"/>
   </url>
@@ -4759,7 +4678,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/west-palm-beach</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/west-palm-beach"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/west-palm-beach"/>
   </url>
@@ -4977,7 +4896,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/materials-acceptance-policy</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/materials-acceptance-policy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/materials-acceptance-policy"/>
   </url>
@@ -5004,5 +4923,47 @@
     <lastmod>2026-06-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/blog/data-protection-during-major-events"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/blog/data-protection-during-major-events"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/lake-city</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/lake-city"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/lake-city"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/birmingham</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/birmingham"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/birmingham"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/chantilly</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/chantilly"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/chantilly"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/mobile</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/mobile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/mobile"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/sioux-falls</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/sioux-falls"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/sioux-falls"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/spartanburg</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/spartanburg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/spartanburg"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/sharon</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/sharon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/sharon"/>
   </url>
 </urlset>
