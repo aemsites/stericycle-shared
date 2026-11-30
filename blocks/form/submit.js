@@ -79,6 +79,9 @@ export function buildLeadFormFields(form) {
   };
 }
 
+// Every submission opts the user in to email communications (STERICMS-1055)
+const OPT_IN_FIELD = 'newslettersignup';
+
 /**
  * Fire the `formSubmit` analytics event (digitalData + GTM dataLayer) with the lead-form data points. PII is emitted as Y/N
  * presence flags only. `leadId` is passed through (currently null until the backend returns it).
@@ -87,11 +90,6 @@ export function buildLeadFormFields(form) {
  */
 function sendDataToAnalytics(form, options = {}) {
   const { eCommEntryPoint = 'N', leadId = null } = options;
-
-// Every submission opts the user in to email communications (STERICMS-1055)
-const OPT_IN_FIELD = 'newslettersignup';
-
-function sendDataToAnalytics(form) {
   const quoteTypeField = form.querySelectorAll("input[name='quote_type'], input[name='Quote_Type'], input[name='QuoteType']");
   let quoteType = '';
   quoteTypeField.forEach((option) => {
