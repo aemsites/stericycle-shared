@@ -424,6 +424,7 @@ async function handleSubmit(e, form, captcha, submitHandler) {
 
       if (typeof submitHandler === 'function') {
         await submitHandler({
+          e,
           formEl: form,
           captcha,
         });
