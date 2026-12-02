@@ -1,4 +1,6 @@
-import { fetchFlows, isYes, normalize } from '../../scripts/ecommerce-flow.js';
+import {
+  appendAdobeVisitorId, fetchFlows, isYes, normalize,
+} from '../../scripts/ecommerce-flow.js';
 
 /**
  * Read the value of a named form control (checked value for radio/checkbox groups).
@@ -137,8 +139,8 @@ async function encryptAesGcm(plaintext, hexKey) {
  * Resolve the full eCommerce redirect URL for a submitted form, or null when the
  * current (POST) behaviour should be used instead. The form data is serialized to JSON,
  * encrypted with AES-256-GCM (hex key from the sheet's `encryption-key` row) and passed as a
- * single `data` query param. Returns null when the form is not eCommerce-enabled, the global
- * toggle is off, no URL resolves, the key is missing/invalid, or encryption fails.
+ * single `data` query param, then decorated with the Adobe visitor ID. Returns null when the
+ * form is not eCommerce-enabled, the global toggle is off, no URL resolves, the key is missing/invalid, or encryption fails.
  * @param {HTMLFormElement} form
  * @returns {Promise<string|null>}
  */
@@ -154,7 +156,8 @@ export async function resolveEcommerceRedirectUrl(form) {
     const json = JSON.stringify(collectFormData(form));
     const data = await encryptAesGcm(json, hexKey);
     const param = `data=${data}`;
-    return baseUrl.includes('?') ? `${baseUrl}&${param}` : `${baseUrl}?${param}`;
+    const fullUrl = baseUrl.includes('?') ? `${baseUrl}&${param}` : `${baseUrl}?${param}`;
+    return await appendAdobeVisitorId(fullUrl);
   } catch {
     // missing/invalid key or crypto failure -> fall back to the normal POST behaviour
     return null;
