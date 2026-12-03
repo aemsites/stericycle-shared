@@ -98,7 +98,6 @@ function buildPopupDOM(title, defs, ph, submitLabel) {
   popup.setAttribute('role', 'complementary');
   popup.setAttribute('aria-label', 'Quick form');
 
-  const checkboxLabel = resolve(ph, defs.newslettersignup?.label?.value, 'I would like to receive Shred-it emails');
   const zipMask = resolve(ph, defs.zip?.placeholder, '_____') || '_____';
   const phoneMask = resolve(ph, defs.phone?.placeholder, '(___) ___-____') || '(___) ___-____';
 
@@ -120,12 +119,9 @@ function buildPopupDOM(title, defs, ph, submitLabel) {
           ${buildField(defs.email, ph)}
           ${buildField(defs.phone, ph, phoneMask)}
         </div>
-        <label class="form-popup-checkbox-row">
-          <input class="form-popup-checkbox" type="checkbox" name="newslettersignup" value="true" checked>
-          <span class="form-popup-checkbox-label">${checkboxLabel}</span>
-        </label>
       </div>
       <div class="form-popup-row">
+        <input type="hidden" name="newslettersignup" value="true">
         <button class="form-popup-submit" type="submit">${submitLabel}</button>
       </div>
       <div class="form-popup-notice"></div>
