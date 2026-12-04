@@ -112,7 +112,9 @@ function arraysHaveMatchingItem(array1, array2) {
 
 export function getEnvironment() {
   const { hostname } = window.location;
-  if (hostname === 'localhost' || hostname.endsWith('.aem.page') || hostname.endsWith('.aem.live') || (hostname.startsWith('stage') && hostname.endsWith('.shredit.com'))) {
+  const isShredit = hostname.endsWith('.shredit.com');
+  if (hostname === 'localhost' || hostname.endsWith('.aem.page') || hostname.endsWith('.aem.live')
+    || (isShredit && (hostname.startsWith('stage') || hostname.startsWith('dev')))) {
     return 'dev';
   }
   if (hostname === 'www.shredit.com') {
@@ -263,7 +265,12 @@ export async function getFloatingContact() {
     ),
     div(
       { class: 'quote-container' },
-      a({ href: navModalPath, class: 'quote-button button primary', 'aria-label': modalButtonTitle }, modalButtonTitle),
+      a({
+        href: navModalPath,
+        class: 'quote-button button primary a-taggable cmp-linkcalltoaction',
+        'aria-label': modalButtonTitle,
+        analytics: 'Request a Quote - Header',
+      }, modalButtonTitle),
     ),
   );
 }
@@ -436,6 +443,15 @@ export function fetchTriggerConfig() {
   };
 }
 
+function getOpenerRegion(anchor) {
+  const label = anchor.getAttribute('analytics') || '';
+  const match = label.match(/(Header|Footer|Body)$/i);
+  if (match) return match[1].toLowerCase();
+  if (anchor.closest('header, .header')) return 'header';
+  if (anchor.closest('footer, .footer')) return 'footer';
+  return 'body';
+}
+
 async function autolinkModals(element) {
   element.addEventListener('click', async (e) => {
     const origin = e.target.closest('a');
@@ -443,7 +459,7 @@ async function autolinkModals(element) {
     if (origin && origin.href && origin.href.includes('/modals/')) {
       e.preventDefault();
       const { openModal } = await import(`${window.hlx.codeBasePath}/blocks/modal/modal.js`);
-      openModal(origin.href);
+      openModal(origin.href, { formSource: getOpenerRegion(origin) });
     }
   });
   const { openOnTrigger } = await import(`${window.hlx.codeBasePath}/blocks/form/trigger.js`);
@@ -948,6 +964,7 @@ async function loadLazy(doc) {
   setupRandomEmailGeneration(doc);
   const main = doc.querySelector('main');
   await loadBlocks(main);
+  await decorateCtaButtons(main);
 
   const { hash } = window.location;
   const element = hash ? doc.getElementById(hash.substring(1)) : false;
