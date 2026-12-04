@@ -22,7 +22,7 @@ import {
 import usStates from './us-states.js';
 import { decorateAnchors, fetchQueryIndex, getLocale, haversineDistance, formatDistance } from '../../scripts/scripts.js';
 import { sendDigitalDataEvent, sendEcommEntryPointEvent } from '../../scripts/martech.js';
-import { resolveFlowUrl } from '../../scripts/ecommerce-flow.js';
+import { appendAdobeVisitorId, resolveFlowUrl } from '../../scripts/ecommerce-flow.js';
 import { getUtmParams } from '../form/utm.js';
 
 let map = null;
@@ -139,6 +139,15 @@ const locDivCreation = (location, ph) => {
     const href = buildBuyNowUrl(ecommerceFlowTemplate, location['zip-code'], resolvedUtmParams);
     const buyNow = a({ class: 'buy-now cmp-linkcalltoaction a-taggable', href }, ph.buynowtext);
     buyNow.setAttribute('analytics', `${ph.buynowtext} - DropOff Entry Point`);
+    // Add the Adobe visitor ID (ECID) to the href ahead of the click, so the link keeps native
+    // behaviour (new tab, middle-click, no popup blocking). Refreshed on hover/focus because the
+    // adobe_mc timestamp is only honoured for a few minutes.
+    const decorateHref = () => {
+      appendAdobeVisitorId(href).then((url) => { buyNow.href = url; });
+    };
+    decorateHref();
+    buyNow.addEventListener('pointerenter', decorateHref);
+    buyNow.addEventListener('focus', decorateHref);
     // Fire the entry-point event on click, before navigation (no form context here).
     buyNow.addEventListener('click', () => {
       sendEcommEntryPointEvent({

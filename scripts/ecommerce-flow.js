@@ -79,3 +79,25 @@ export async function resolveFlowUrl(flowKey) {
   if (!isYes(map.enabled)) return null;
   return map[normalize(flowKey)] || null;
 }
+
+/**
+ * Append the Adobe visitor identity (ECID) to a URL via the Web SDK (`alloy`), so the external
+ * checkout can stitch the session. Never rejects: resolves with the original URL when alloy is
+ * unavailable (blocked/not loaded yet), errors, or does not answer within `timeoutMs`.
+ * @param {string} url
+ * @param {number} [timeoutMs]
+ * @returns {Promise<string>}
+ */
+export async function appendAdobeVisitorId(url, timeoutMs = 1500) {
+  if (typeof window.alloy !== 'function') return url;
+  try {
+    const decorate = window.alloy('appendIdentityToUrl', { url })
+      .then((result) => result?.url || url);
+    const timeout = new Promise((resolve) => {
+      setTimeout(() => resolve(url), timeoutMs);
+    });
+    return await Promise.race([decorate, timeout]);
+  } catch {
+    return url;
+  }
+}
