@@ -2757,23 +2757,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/regular-offer"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up</loc>
-    <lastmod>2025-04-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://www.shredit.com/en-ie/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://www.shredit.com/en-gb/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="de-DE" href="https://www.shredit.com/de-de/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.shredit.com/pt-pt/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shredit.com/fr-ca/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="en-BE" href="https://www.shredit.com/en-be/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.shredit.com/fr-be/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.shredit.com/fr-fr/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://www.shredit.com/fr-lu/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shredit.com/en-ca/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="es-ES" href="https://www.shredit.com/es-es/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/professional-shredders-shred-it-and-skateboarding-legend-tony-hawk-team-up"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/newsletter</loc>
     <lastmod>2025-04-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/newsletter"/>
@@ -4211,12 +4194,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/milwaukee"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/service-locations/minnesota</loc>
-    <lastmod>2026-07-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/minnesota"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/minnesota"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/service-locations/mesa</loc>
     <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/mesa"/>
@@ -4959,5 +4936,11 @@
     <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/sharon"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/sharon"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/hartford</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/hartford"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/hartford"/>
   </url>
 </urlset>
