@@ -79,3 +79,45 @@ export async function resolveFlowUrl(flowKey) {
   if (!isYes(map.enabled)) return null;
   return map[normalize(flowKey)] || null;
 }
+
+/**
+ * Append the Adobe visitor identity (ECID) to a URL via the Web SDK (`alloy`), so the external
+ * checkout can stitch the session. Never rejects: resolves with the original URL when alloy is
+ * unavailable (blocked/not loaded yet), errors, or does not answer within `timeoutMs`.
+ * @param {string} url
+ * @param {number} [timeoutMs]
+ * @returns {Promise<string>}
+ */
+export async function appendAdobeVisitorId(url, timeoutMs = 1500) {
+  if (typeof window.alloy !== 'function') return url;
+  try {
+    const decorate = window.alloy('appendIdentityToUrl', { url })
+      .then((result) => result?.url || url);
+    const timeout = new Promise((resolve) => {
+      setTimeout(() => resolve(url), timeoutMs);
+    });
+    return await Promise.race([decorate, timeout]);
+  } catch {
+    return url;
+  }
+}
+
+const LEGACY_DROPOFF_HOST = 'shop-shredit.stericycle.com';
+const LEGACY_DROPOFF_PATH = '/commerce_storefront_ui/walkin.aspx';
+
+/**
+ * Checks whether an anchor's href points at the drop-off checkout handoff — either the current
+ * checkout flow or the legacy walk-in portal still linked from the individual location-page
+ * templates.
+ * @param {string} href anchor href
+ * @returns {boolean}
+ */
+export function isDropoffCheckoutLink(href) {
+  try {
+    const url = new URL(href);
+    if (url.pathname === '/dropoff') return true;
+    return url.hostname === LEGACY_DROPOFF_HOST && url.pathname === LEGACY_DROPOFF_PATH;
+  } catch {
+    return false;
+  }
+}

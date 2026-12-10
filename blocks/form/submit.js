@@ -82,6 +82,9 @@ export function buildLeadFormFields(form) {
 // Every submission opts the user in to email communications (STERICMS-1055)
 const OPT_IN_FIELD = 'newslettersignup';
 
+// Delay before the eCommerce checkout redirect so analytics events can be sent
+const ECOMM_REDIRECT_DELAY_MS = 1000;
+
 /**
  * Fire the `formSubmit` analytics event (digitalData + GTM dataLayer) with the lead-form data points. PII is emitted as Y/N
  * presence flags only. `leadId` is passed through (currently null until the backend returns it).
@@ -289,6 +292,8 @@ export async function submitForm(e, form, captcha) {
         Email: lead.Email,
         Phone: lead.Phone,
       });
+      // Give the analytics beacons time to dispatch before the page unloads.
+      await new Promise((resolve) => { setTimeout(resolve, ECOMM_REDIRECT_DELAY_MS); });
       window.location.assign(redirectUrl);
       return;
     }
