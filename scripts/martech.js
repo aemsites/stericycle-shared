@@ -1,6 +1,7 @@
 import { getMetadata, loadScript } from './aem.js';
 // eslint-disable-next-line import/no-cycle
 import { getLocaleAsBCP47 } from './scripts.js';
+import { appendAdobeVisitorId, isDropoffCheckoutLink } from './ecommerce-flow.js';
 
 function initDataLayer() {
   let author = '';
@@ -280,24 +281,23 @@ function resolveModalServiceLine(a) {
   return ECOMM_MODAL_SERVICE_LINES[modalPath];
 }
 
-const LEGACY_DROPOFF_HOST = 'shop-shredit.stericycle.com';
-const LEGACY_DROPOFF_PATH = '/commerce_storefront_ui/walkin.aspx';
-
 /**
- * Checks whether an anchor's href points at the drop-off checkout handoff — either the current
- * checkout flow or the legacy walk-in portal still linked from the individual location-page
- * templates.
- * @param {string} href anchor href
- * @returns {boolean}
+ * Adds the Adobe visitor ID (adobe_mc) to a drop-off checkout CTA ahead of the click, so the link
+ * keeps native behaviour. Refreshed on hover/focus because the adobe_mc timestamp is only honoured
+ * for a few minutes.
+ * @param {HTMLAnchorElement} a anchor element
  */
-function isDropoffCheckoutLink(href) {
-  try {
-    const url = new URL(href);
-    if (url.pathname === '/dropoff') return true;
-    return url.hostname === LEGACY_DROPOFF_HOST && url.pathname === LEGACY_DROPOFF_PATH;
-  } catch {
-    return false;
-  }
+function decorateDropoffHref(a) {
+  if (a.dataset.adobeMcWired) return;
+  a.dataset.adobeMcWired = 'true';
+  const decorate = () => {
+    const url = new URL(a.href);
+    url.searchParams.delete('adobe_mc');
+    appendAdobeVisitorId(url.href).then((decorated) => { a.href = decorated; });
+  };
+  decorate();
+  a.addEventListener('pointerenter', decorate);
+  a.addEventListener('focus', decorate);
 }
 
 /**
@@ -331,7 +331,10 @@ export async function decorateCtaButtons(element) {
         const serviceLine = resolveModalServiceLine(a);
         a.setAttribute('analytics', serviceLine ? `${analyticsLabel} - ${serviceLine} Entry Point` : analyticsLabel);
       }
-      if (isDropoffCheckoutLink(a.href)) wireDropoffCtaEntryPoint(a);
+      if (isDropoffCheckoutLink(a.href)) {
+        wireDropoffCtaEntryPoint(a);
+        decorateDropoffHref(a);
+      }
     });
   }, 100);
 }

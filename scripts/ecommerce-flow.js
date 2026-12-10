@@ -101,3 +101,23 @@ export async function appendAdobeVisitorId(url, timeoutMs = 1500) {
     return url;
   }
 }
+
+const LEGACY_DROPOFF_HOST = 'shop-shredit.stericycle.com';
+const LEGACY_DROPOFF_PATH = '/commerce_storefront_ui/walkin.aspx';
+
+/**
+ * Checks whether an anchor's href points at the drop-off checkout handoff — either the current
+ * checkout flow or the legacy walk-in portal still linked from the individual location-page
+ * templates.
+ * @param {string} href anchor href
+ * @returns {boolean}
+ */
+export function isDropoffCheckoutLink(href) {
+  try {
+    const url = new URL(href);
+    if (url.pathname === '/dropoff') return true;
+    return url.hostname === LEGACY_DROPOFF_HOST && url.pathname === LEGACY_DROPOFF_PATH;
+  } catch {
+    return false;
+  }
+}
