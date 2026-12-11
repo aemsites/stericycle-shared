@@ -3746,12 +3746,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/mesa"/>
   </url>
   <url>
-    <loc>https://www.shredit.com/en-us/service-locations/new-york-long-island</loc>
-    <lastmod>2026-09-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/new-york-long-island"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/new-york-long-island"/>
-  </url>
-  <url>
     <loc>https://www.shredit.com/en-us/service-locations/new-jersey</loc>
     <lastmod>2026-03-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/new-jersey"/>
@@ -4147,7 +4141,7 @@
   </url>
   <url>
     <loc>https://www.shredit.com/en-us/service-locations/white-plains</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/white-plains"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/white-plains"/>
   </url>
@@ -4470,5 +4464,11 @@
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/hartford"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/hartford"/>
+  </url>
+  <url>
+    <loc>https://www.shredit.com/en-us/service-locations/long-island</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.shredit.com/en-us/service-locations/long-island"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.shredit.com/en-us/service-locations/long-island"/>
   </url>
 </urlset>
