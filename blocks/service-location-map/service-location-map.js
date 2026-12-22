@@ -28,8 +28,10 @@ import { getUtmParams } from '../form/utm.js';
 let map = null;
 let referencePoint = null;
 let dropoffMode = false;
+let mapFitted = false;
 
 const RADIUS_KM = 80.4672;
+const MAP_LOAD_TIMEOUT_MS = 10000;
 
 let ecommerceFlowTemplate = null;
 let resolvedUtmParams = {};
@@ -229,7 +231,7 @@ async function fetchLocations(isDropoff, ph) {
     });
 }
 
-function applyMarkers(locations, block, ph, isDropoff) {
+function applyMarkers(locations, block, ph) {
   locations.forEach((location) => {
     const el = div({ class: 'marker' }, span({ class: 'icon icon-marker', id: `marker-${location.index}`, title: location.title }));
 
@@ -245,7 +247,7 @@ function applyMarkers(locations, block, ph, isDropoff) {
           const targetDiv = document.getElementById(`location-${id}`);
           if (targetDiv) {
             targetDiv.classList.remove('highlight');
-            if (isDropoff && targetDiv.dataset.revealed === 'true') {
+            if (targetDiv.dataset.revealed === 'true') {
               targetDiv.remove();
             }
           }
@@ -259,7 +261,7 @@ function applyMarkers(locations, block, ph, isDropoff) {
         const mapList = block.querySelector('.map-list');
         let targetDiv = document.getElementById(`location-${location.index}`);
 
-        if (!targetDiv && isDropoff && mapList) {
+        if (!targetDiv && mapList) {
           mapList.querySelector('.prompt-card')?.remove();
           location.distance = referencePoint
             ? haversineDistance(location.lat, location.lng, referencePoint.latitude, referencePoint.longitude)
@@ -281,7 +283,7 @@ function applyMarkers(locations, block, ph, isDropoff) {
         const targetDiv = document.getElementById(`location-${id}`);
         if (targetDiv) {
           targetDiv.classList.remove('highlight');
-          if (isDropoff && targetDiv.dataset.revealed === 'true') {
+          if (targetDiv.dataset.revealed === 'true') {
             targetDiv.remove();
           }
         }
@@ -329,8 +331,10 @@ const renderLocationList = (locations, block, ph, state) => {
   if (resolvedState === 'prompt') {
     locationContainer.classList.add('prompt');
     const promptCard = div({ class: 'location-item prompt-card' });
-    promptCard.appendChild(p({}, ph.dropoffsearchprompttext
-      || 'Please enter, State, City or ZIP in the search and your facility will populate'));
+    promptCard.appendChild(p({}, dropoffMode
+      ? (ph.dropoffsearchprompttext
+        || 'Please enter, State, City or ZIP in the search and your facility will populate')
+      : (ph.servicemapziptext || '')));
     locationContainer.appendChild(promptCard);
   } else if (resolvedState === 'no-results') {
     const tempP = dropoffMode
@@ -400,6 +404,7 @@ const getCenterPoint = () => {
 
 const fitMapToRadius = (lat, lng) => {
   if (!map) return;
+  mapFitted = true;
   const dLat = RADIUS_KM / 111.32;
   const dLng = RADIUS_KM / (111.32 * Math.cos(lat * (Math.PI / 180)));
   map.fitBounds(
@@ -409,21 +414,19 @@ const fitMapToRadius = (lat, lng) => {
 };
 
 const dragAndZoom = (locations, block, ph, isDropoff) => {
-  if (isDropoff && !referencePoint) return;
+  if (!referencePoint) return;
   const bounds = map?.getBounds();
 
   const tempLocations = locations
     .filter((location) => {
       if (!bounds?.contains([location.lng, location.lat])) return false;
-      if (isDropoff && referencePoint) {
+      if (isDropoff) {
         return haversineDistance(location.lat, location.lng, referencePoint.latitude, referencePoint.longitude) <= RADIUS_KM;
       }
       return true;
     })
     .map((location) => {
-      const refLat = (isDropoff && referencePoint) ? referencePoint.latitude : map?.getCenter().lat;
-      const refLng = (isDropoff && referencePoint) ? referencePoint.longitude : map?.getCenter().lng;
-      location.distance = haversineDistance(location.lat, location.lng, refLat, refLng);
+      location.distance = haversineDistance(location.lat, location.lng, referencePoint.latitude, referencePoint.longitude);
       return location;
     });
 
@@ -450,13 +453,13 @@ const mapInitialization = async (locations, block, ph, isDropoff) => {
 
   map.setCenter([centerPoint.longitude, centerPoint.latitude]);
   map.setZoom(centerPoint.zoom);
-  applyMarkers(locations, block, ph, isDropoff);
+  applyMarkers(locations, block, ph);
 
   map.on('load', () => {
-    if (isDropoff && referencePoint) {
-      fitMapToRadius(referencePoint.latitude, referencePoint.longitude);
-    } else {
+    if (!referencePoint) {
       map.setCenter([centerPoint.longitude, centerPoint.latitude]);
+    } else if (!mapFitted) {
+      fitMapToRadius(referencePoint.latitude, referencePoint.longitude);
     }
     const mapInputLocationButton = block.querySelector('.map-input-location');
     mapInputLocationButton?.classList.remove('disabled');
@@ -536,11 +539,10 @@ const mapInputSearchOnCLick = async (block, locations, ph, type) => {
     setReferencePoint(resultObj.lat, resultObj.lng);
 
     if (map && locations.length > 0) {
-      if (dropoffMode) {
-        map.once('moveend', () => dragAndZoom(locations, block, ph, true));
-      }
+      map.once('moveend', () => dragAndZoom(locations, block, ph, dropoffMode));
       if (stateFound) {
         const { bbox } = stateFound;
+        mapFitted = true;
         await map.fitBounds([
           [bbox[0], bbox[1]],
           [bbox[2], bbox[3]],
@@ -565,8 +567,10 @@ const handleSearchSubmit = async (event, block, locations, ph, type) => {
 
 const requestGeolocation = (block, locations, ph, isAutomatic, onSuccess, onDenied) => {
   const successCallback = (position) => {
+    if (isAutomatic && referencePoint) return;
     const { latitude, longitude } = position.coords;
     setReferencePoint(latitude, longitude);
+    map?.once('moveend', () => dragAndZoom(locations, block, ph, dropoffMode));
     fitMapToRadius(latitude, longitude);
     sendDigitalDataEvent({
       event: 'search',
@@ -733,18 +737,28 @@ export default async function decorate(block) {
 
   const hashTerm = window.location.hash ? window.location.hash.substring(1) : null;
 
-  calculateLocationListDistance(locations, getCenterPoint());
-  if (isDropoff) {
-    renderLocationList([], block, ph, 'prompt');
-  } else {
-    renderAndSortLocationList(locations, block, ph);
-  }
+  renderLocationList([], block, ph, 'prompt');
   decorateAnchors(block);
+
+  const showUnmappedList = () => {
+    if (isDropoff || !block.querySelector('.map-list.prompt')) return;
+    if (referencePoint) calculateLocationListDistance(locations, referencePoint);
+    renderAndSortLocationList(locations, block, ph);
+  };
 
   // STERICMS-1054: set up map init + observer before the eCommerce-flow await so the
   // Search / Use My Location buttons enable on map load regardless of the sheet fetch.
   const initMap = async () => {
-    await mapInitialization(locations, block, ph, isDropoff);
+    try {
+      await mapInitialization(locations, block, ph, isDropoff);
+    } catch (error) {
+      // eslint-disable-next-line no-console
+      console.error('service-location-map: map unavailable', error);
+      showUnmappedList();
+      return;
+    }
+    const loadTimer = setTimeout(showUnmappedList, MAP_LOAD_TIMEOUT_MS);
+    map.once('load', () => clearTimeout(loadTimer));
     if (hashTerm) {
       block.querySelector('.map-input').value = hashTerm;
       await mapInputSearchOnCLick(block, locations, ph, searchType);
@@ -775,16 +789,17 @@ export default async function decorate(block) {
     await ecommerceReady;
   }
 
-  if (isDropoff && !hashTerm) {
-    requestGeolocation(block, locations, ph, true, (position) => {
+  if (!hashTerm) {
+    const renderNearby = isDropoff ? (position) => {
       const { latitude, longitude } = position.coords;
       calculateLocationListDistance(locations, { latitude, longitude });
       const nearby = locations.filter(
         (loc) => haversineDistance(loc.lat, loc.lng, latitude, longitude) <= RADIUS_KM,
       );
       renderAndSortLocationList(nearby, block, ph, nearby.length > 0 ? 'results' : 'no-results');
-    }, () => {
-      renderLocationList([], block, ph, 'prompt');
+    } : null;
+    requestGeolocation(block, locations, ph, true, renderNearby, () => {
+      if (!referencePoint) renderLocationList([], block, ph, 'prompt');
     });
   }
 }
