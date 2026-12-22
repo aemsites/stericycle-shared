@@ -158,8 +158,8 @@
   margin-bottom: 1.5rem;
 }
 
-.block.service-location-map.drop-off .map-list.no-result,
-.block.service-location-map.drop-off .map-list.prompt {
+.block.service-location-map .map-list.prompt,
+.block.service-location-map.drop-off .map-list.no-result {
   height: auto;
 }
 
